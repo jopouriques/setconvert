@@ -1,0 +1,10 @@
+---
+description: Never add Cursor/agent co-author attribution to git commits or PRs
+alwaysApply: true
+---
+
+# Sem atribuição do Cursor em commits
+
+- Nunca inclua `Co-authored-by: Cursor`, `Co-authored-by: cursoragent`, `Made-with: Cursor` ou trailers equivalentes em mensagens de commit ou descrições de PR.
+- Ao criar commits, use apenas a mensagem pedida; não acrescente trailers de autoria de IA.
+- Se o Cursor injetar esse trailer automaticamente, remova-o antes de concluir (amend local se o commit ainda não foi compartilhado; se já foi, avise o usuário antes de force push).

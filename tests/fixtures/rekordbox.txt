@@ -1,0 +1,5 @@
+#	Artwork	Track Title	Artist	Album	Genre	BPM	Rating	Time	Key	Date Added
+1		Cola (Original Mix)	CamelPhat & Elderbrook	Cola	Tech House	122.00		07:00	5A	2024-01-10
+2		Return To Oz (ARTBAT Remix)	Monolink	Return To Oz	Melodic House	123.00		07:38	8A	2024-01-10
+3		Losing It	FISHER		Tech House	125.00		04:09	7A	2024-02-01
+4		Children (Extended Mix)	Tinlicker & Robert Miles	Children	Progressive House	124,50		06:45	4A	2024-02-03
